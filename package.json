@@ -1,0 +1,11 @@
+{
+  "name": "task-manager-assignment",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small full-stack task manager for a technical assignment",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/run-tests.js"
+  }
+}

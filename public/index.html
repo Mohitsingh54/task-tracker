@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Tracker</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero">
+        <p class="eyebrow">Task Tracker</p>
+        <h1>Organize daily tasks in one simple place.</h1>
+        <p class="hero-copy">
+          Use Task Tracker to create tasks, update progress, edit task names,
+          and remove completed work with a clean and simple interface.
+        </p>
+      </section>
+
+      <section class="panel">
+        <form id="task-form" class="task-form">
+          <label class="field">
+            <span>New task</span>
+            <input
+              id="title"
+              name="title"
+              type="text"
+              maxlength="120"
+              placeholder="Write a clear task title"
+              required
+            />
+          </label>
+          <button id="submit-button" type="submit">Add task</button>
+        </form>
+
+        <div class="status-row">
+          <p id="message" class="message" role="status" aria-live="polite"></p>
+          <p id="task-count" class="task-count"></p>
+        </div>
+
+        <div class="toolbar" aria-label="Task filters">
+          <button class="filter-button active" type="button" data-filter="all">
+            All
+          </button>
+          <button class="filter-button" type="button" data-filter="active">
+            Active
+          </button>
+          <button class="filter-button" type="button" data-filter="completed">
+            Completed
+          </button>
+        </div>
+
+        <div id="loading" class="state-card">Loading tasks...</div>
+        <div id="error" class="state-card error hidden"></div>
+        <ul id="task-list" class="task-list hidden" aria-live="polite"></ul>
+        <div id="empty-state" class="state-card hidden">
+          No tasks yet. Add one to get started.
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
