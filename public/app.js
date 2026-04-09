@@ -79,7 +79,9 @@ function renderTasks() {
     checkbox.className = "task-checkbox";
     checkbox.checked = task.completed;
     checkbox.setAttribute("aria-label", `Mark ${task.title} as completed`);
-    checkbox.addEventListener("change", () => updateTask(task.id, checkbox.checked));
+    checkbox.addEventListener("change", () =>
+      updateTask(task.id, { completed: checkbox.checked })
+    );
 
     const content = document.createElement("div");
     content.className = "task-content";
